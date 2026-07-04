@@ -1,0 +1,30 @@
+# Cookies（敏感信息，不提交）
+cookies.txt
+.bilibili_cookies.txt
+*.cookies
+
+# 下载的视频
+downloads/
+*.mp4
+*.mkv
+*.flv
+*.webm
+*.mp3
+
+# 日志
+failed.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# yt-dlp
+yt-dlp.exe
+.yt-dlp/

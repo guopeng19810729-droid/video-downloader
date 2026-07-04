@@ -1,0 +1,13 @@
+# URL 列表示例文件
+# 每行一个视频链接
+# 以 # 开头的行为注释
+
+# B站视频
+https://www.bilibili.com/video/BV1RxyDBCENK
+https://www.bilibili.com/video/BVxxxxxx
+
+# YouTube 视频
+# https://www.youtube.com/watch?v=xxxxxx
+
+# 抖音视频
+# https://www.douyin.com/video/xxxxxx
